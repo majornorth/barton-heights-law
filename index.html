@@ -70,10 +70,7 @@
   .services { background: var(--mist); padding: 90px 4vw; text-align: center; }
   .services .intro { font-size: 20px; font-weight: 400; max-width: 900px; margin: 0 auto 50px; }
   .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-  .card .ph { aspect-ratio: 16 / 9; display: grid; place-items: center; color: rgba(255,255,255,.9); font-size: 46px; }
-  .card:nth-child(1) .ph { background: linear-gradient(135deg, #8fb6c6, #4f7f93); }
-  .card:nth-child(2) .ph { background: linear-gradient(135deg, #a7a7b3, #5c5c6b); }
-  .card:nth-child(3) .ph { background: linear-gradient(135deg, #6f97a8, #2c4653); }
+  .card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
   .card h3 { font-size: 22px; margin-top: 18px; }
 
   /* CTA */
@@ -181,9 +178,9 @@
     <!-- PLACEHOLDER counties: confirm where James practices -->
     <p class="intro">We practice exclusively in Family Court in Richland and Lexington Counties, SC, with a focus on:</p>
     <div class="cards">
-      <div class="card"><div class="ph" aria-hidden="true">&#9878;</div><h3>Separation and Divorce</h3></div>
-      <div class="card"><div class="ph" aria-hidden="true">&#9829;</div><h3>Custody and Support</h3></div>
-      <div class="card"><div class="ph" aria-hidden="true">&#9998;</div><h3>Modification and Enforcement of Prior Orders</h3></div>
+      <div class="card"><img src="images/svc-divorce.jpg" alt="Two people at a table with a separation agreement and a wedding ring" width="900" height="502" loading="lazy"><h3>Separation and Divorce</h3></div>
+      <div class="card"><img src="images/svc-custody.jpg" alt="A parent walking hand in hand with a young child on an autumn sidewalk" width="900" height="502" loading="lazy"><h3>Custody and Support</h3></div>
+      <div class="card"><img src="images/svc-modification.jpg" alt="An attorney reviewing a filed court order at a desk" width="900" height="502" loading="lazy"><h3>Modification and Enforcement of Prior Orders</h3></div>
     </div>
   </section>
 
