@@ -47,8 +47,8 @@
 
   /* Why */
   .why { display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; align-items: center; padding: 110px 8vw; }
-  .why .mark { aspect-ratio: 4 / 3; background: var(--mist); display: grid; place-items: center; font-family: "Lato", sans-serif; font-size: clamp(48px, 7vw, 96px); color: #c9c9d1; letter-spacing: .02em; }
-  .why .mark b { font-weight: 700; color: #b5b5bf; }
+  .why .photo { display: flex; justify-content: center; }
+  .why .photo img { width: 100%; max-width: 300px; height: auto; display: block; }
   .why h2 { font-size: 40px; }
   .why p { margin: 0 0 1.1em; }
 
@@ -144,7 +144,7 @@
   </section>
 
   <section class="why" id="about">
-    <div class="mark" aria-hidden="true"><div><b>BH</b>L</div></div>
+    <div class="photo"><img src="images/james-milliken.jpg" alt="James Milliken" width="480" height="480"></div>
     <div>
       <h2>Our Approach</h2>
       <!-- PLACEHOLDER bio: confirm every fact with James before launch -->
